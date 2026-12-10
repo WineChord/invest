@@ -1,55 +1,55 @@
 symbol,price,currency,price_as_of,source,retrieved_at,notes
-AAOI,35.2250,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-ALAB,181.2000,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-ASPI,2.8500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-ASTS,27.1800,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh for confirmed holding.
-BE,188.7400,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-CBRS,96.1900,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-CIFR,6.5800,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-CRCL,46.4200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-CRDO,90.8500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-CRWV,44.8700,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-ENRD,1.6600,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-ETN,329.0200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-FLY,21.4500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-FN,311.5000,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-GILT,5.1200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh for confirmed holding.
-GSAT,86.7500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-HQ,9.7500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-IMSR,2.3500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-INFQ,8.8600,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-IONQ,31.0500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-IQMX,8.7200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-IREN,13.3500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh for confirmed holding.
-KTOS,30.4700,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-LEU,76.9900,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-LITE,557.2200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-LUNR,9.9900,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-MDA,31.4500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh for confirmed holding.
-MU,665.1500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh for confirmed holding.
-NBIS,92.5350,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-NNE,7.6700,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-NUCL,2.4500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-NWPX,85.9800,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-OCC,7.8000,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-OKLO,19.0800,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-POET,3.8000,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-PWR,621.0500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-QBTS,9.7200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-QSI,1.0400,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-QTEX,0.7960,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-QUBT,5.4900,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-RDW,6.6900,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-RGTI,10.9400,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-RIOT,17.1500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-RKLB,57.1400,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh for confirmed holding.
-SEI,64.9200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-SMR,3.2200,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-SPCX,135.1300,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-STDN,7.1800,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-VOYG,21.2500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-VRT,178.8500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-WULF,10.5600,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-WYFI,9.2500,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-XNDU,2.3300,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
-YSS,3.5600,USD,2026-12-08,Yahoo Finance chart,2026-12-09T17:05:43.709Z,Automated daily close refresh from committed price history.
+AAOI,37.0200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+ALAB,192.1800,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+ASPI,2.8000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+ASTS,26.9200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh for confirmed holding.
+BE,193.5900,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+CBRS,106.0200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+CIFR,7.5500,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+CRCL,48.7800,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+CRDO,94.2400,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+CRWV,46.9400,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+ENRD,0.9000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+ETN,336.5600,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+FLY,21.0000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+FN,336.5600,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+GILT,5.1800,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh for confirmed holding.
+GSAT,86.5200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+HQ,9.8000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+IMSR,2.7200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+INFQ,9.0700,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+IONQ,32.1700,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+IQMX,8.7600,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+IREN,14.2900,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh for confirmed holding.
+KTOS,32.7600,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+LEU,80.0400,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+LITE,582.6200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+LUNR,10.2500,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+MDA,31.9000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh for confirmed holding.
+MU,739.0800,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh for confirmed holding.
+NBIS,100.1100,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+NNE,7.6800,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+NUCL,2.3400,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+NWPX,86.4700,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+OCC,8.2700,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+OKLO,19.7000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+POET,4.0500,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+PWR,640.3100,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+QBTS,9.9700,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+QSI,1.0600,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+QTEX,0.8610,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+QUBT,5.8700,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+RDW,6.8900,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+RGTI,11.3000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+RIOT,18.8800,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+RKLB,58.0600,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh for confirmed holding.
+SEI,68.9000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+SMR,3.0700,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+SPCX,137.9800,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+STDN,6.9200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+VOYG,21.1300,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+VRT,185.0300,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+WULF,11.1900,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+WYFI,8.8000,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+XNDU,2.4200,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
+YSS,3.7300,USD,2026-12-09,Yahoo Finance chart,2026-12-10T18:38:29.859Z,Automated daily close refresh from committed price history.
